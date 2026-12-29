@@ -1,0 +1,25 @@
+code,item,unit,price,notes
+LAB-HANDY,Handyman labor,hour,85,Billed in half hours
+MIN-HANDY,Handyman visit minimum,visit,150,Applies before travel fee and materials
+LAB-HAUL,Hauling (truck + 1 person),hour,125,2-hour minimum
+MIN-HAUL,Hauling minimum,job,250,2 hours of hauling
+HELP-HAUL,Extra helper for heavy hauling,hour,45,Only when the load needs two people
+TV-S,Mount TV up to 65 inches on drywall,each,145,Flat rate; mount supplied by customer unless noted
+TV-L,Mount TV 66 to 85 inches,each,195,Flat rate; two-person job
+ASM,Assemble one standard flat-pack piece,each,95,Bookshelf, dresser, desk, bed frame
+DRY-S,Drywall patch up to 6 inches,each,120,Includes patch and primer; color paint not included
+DRY-M,Drywall patch 7 to 12 inches,each,185,Includes patch and primer
+PAINT-TOUCH,Paint touch-up,hour,85,Billed as handyman labor; customer supplies matching paint
+FAN,Swap a ceiling fan or light fixture (existing wiring),each,130,Existing wiring only
+FAUCET,Swap a faucet or toilet,each,160,Swap only; fixture supplied by customer unless noted
+FENCE-POST,Reset one leaning fence post,each,140,Includes concrete
+FENCE-BOARD,Replace one fence board,each,18,
+GATE,Repair or rehang a gate,each,110,
+DECK-BOARD,Replace one deck board,each,32,
+GUTTER-1,Gutter cleaning; single story up to 150 ft,job,185,Two-story homes are quoted hourly after a look
+DISP-S,Disposal fee; small load (pickup bed or less),load,45,Estimate; adjusted to the dump receipt
+DISP-M,Disposal fee; medium load (about half a trailer),load,95,Estimate; adjusted to the dump receipt
+DISP-L,Disposal fee; large load (full trailer),load,175,Estimate; adjusted to the dump receipt
+MAT-MARKUP,Materials bought by the shop,percent,15,Added to receipt cost
+TRAVEL-A,Travel fee Zone A (Boise; Meridian; Eagle; Garden City),trip,0,
+TRAVEL-B,Travel fee Zone B (Nampa; Caldwell; Kuna; Star; Middleton),trip,25,
